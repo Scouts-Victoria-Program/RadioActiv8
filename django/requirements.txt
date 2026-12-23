@@ -63,7 +63,7 @@ six==1.16.0
     # via asttokens
 soupsieve==2.9
     # via beautifulsoup4
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via
     #   django
     #   django-debug-toolbar
